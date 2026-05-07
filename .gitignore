@@ -1,0 +1,8 @@
+# Generated PDF outputs
+*.pdf
+
+# Python cache/temp
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
